@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scanline overlay -->
+  <div class="scanlines"></div>
+  <!-- Grid bg -->
+  <canvas id="grid-canvas"></canvas>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-logo">
+      <span class="bracket">[</span>DEV<span class="bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about" data-text="ABOUT">ABOUT</a></li>
+      <li><a href="#skills" data-text="SKILLS">SKILLS</a></li>
+      <li><a href="#projects" data-text="PROJECTS">PROJECTS</a></li>
+      <li><a href="#contact" data-text="CONTACT">CONTACT</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">ONLINE</span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-tag">&lt;html&gt;</div>
+
+      <div class="hero-title-block">
+        <p class="hero-sub">// INITIALIZING PORTFOLIO...</p>
+        <h1 class="hero-name" id="hero-name">Dozo</h1>
+        <div class="hero-role">
+          <span class="role-prefix">&gt; </span>
+          <span class="role-text" id="typed-role"></span>
+          <span class="cursor-blink">█</span>
+        </div>
+      </div>
+
+      <p class="hero-desc">
+        Building fast, scalable, pixel-perfect web experiences.<br />
+        From backend APIs to frontend animations — all in the stack.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">VIEW_PROJECTS.exe</a>
+        <a href="#contact" class="btn btn-outline">HIRE_ME.sh</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="47">0</span><span class="stat-label">PROJECTS</span></div>
+        <div class="stat-divider">//</div>
+        <div class="stat"><span class="stat-num" data-target="5">0</span><span class="stat-label">YEARS EXP</span></div>
+        <div class="stat-divider">//</div>
+        <div class="stat"><span class="stat-num" data-target="99">0</span><span class="stat-label">% UPTIME</span></div>
+      </div>
+
+      <div class="hero-tag">&lt;/html&gt;</div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="terminal">
+        <div class="terminal-bar">
+          <span class="t-dot red"></span>
+          <span class="t-dot yellow"></span>
+          <span class="t-dot green"></span>
+          <span class="t-title">bash ~ terminal</span>
+        </div>
+        <div class="terminal-body" id="terminal-body">
+          <p><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></p>
+          <p class="t-output">alex_morgan // web_developer</p>
+          <p><span class="t-prompt">$</span> <span class="t-cmd">cat skills.json</span></p>
+          <p class="t-output">{</p>
+          <p class="t-output pad">"frontend": ["React", "Next.js", "GSAP"],</p>
+          <p class="t-output pad">"backend": ["Node.js", "Python", "Go"],</p>
+          <p class="t-output pad">"database": ["PostgreSQL", "MongoDB"],</p>
+          <p class="t-output pad">"devops": ["Docker", "AWS", "CI/CD"]</p>
+          <p class="t-output">}</p>
+          <p><span class="t-prompt">$</span> <span class="t-cmd">git status</span></p>
+          <p class="t-output">On branch <span class="t-green">main</span> — all systems go ✓</p>
+          <p class="t-cursor">█</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2 class="section-title">ABOUT_ME<span class="blink">_</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="about-p">
+          <span class="code-comment">// WHO AM I?</span><br />
+          I'm a full-stack web developer obsessed with clean code, cutting-edge tech, and interfaces that feel alive. I write code that runs efficiently in production — not just demos.
+        </p>
+        <p class="about-p">
+          <span class="code-comment">// PHILOSOPHY</span><br />
+          Code is craft. Every function, every component, every API endpoint is an opportunity to build something elegant and resilient.
+        </p>
+        <div class="about-badges">
+          <span class="badge">Open Source</span>
+          <span class="badge">Performance First</span>
+          <span class="badge">Accessibility</span>
+          <span class="badge">Clean Code</span>
+        </div>
+      </div>
+
+      <div class="about-code">
+        <div class="code-card">
+          <div class="code-line"><span class="kw">const</span> <span class="var">developer</span> = {</div>
+          <div class="code-line pad"><span class="str">name</span>: <span class="val">"Alex Morgan"</span>,</div>
+          <div class="code-line pad"><span class="str">location</span>: <span class="val">"Remote 🌍"</span>,</div>
+          <div class="code-line pad"><span class="str">role</span>: <span class="val">"Web Developer"</span>,</div>
+          <div class="code-line pad"><span class="str">coffee</span>: <span class="num">Infinity</span>,</div>
+          <div class="code-line pad"><span class="str">available</span>: <span class="bool">true</span>,</div>
+          <div class="code-line pad"><span class="str">hobbies</span>: [</div>
+          <div class="code-line pad2"><span class="val">"building things"</span>,</div>
+          <div class="code-line pad2"><span class="val">"open source"</span>,</div>
+          <div class="code-line pad2"><span class="val">"breaking prod"</span></div>
+          <div class="code-line pad">],</div>
+          <div class="code-line">};</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2 class="section-title">TECH_STACK<span class="blink">_</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-category">
+        <h3 class="cat-title"><span class="cat-icon">◈</span> FRONTEND</h3>
+        <div class="skill-bars">
+          <div class="skill-item">
+            <span class="skill-name">React / Next.js</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+            <span class="skill-pct">95%</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">TypeScript</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            <span class="skill-pct">88%</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">CSS / GSAP</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+            <span class="skill-pct">92%</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Three.js / WebGL</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            <span class="skill-pct">75%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3 class="cat-title"><span class="cat-icon">◈</span> BACKEND</h3>
+        <div class="skill-bars">
+          <div class="skill-item">
+            <span class="skill-name">Node.js / Express</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            <span class="skill-pct">90%</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Python / FastAPI</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="83"></div></div>
+            <span class="skill-pct">83%</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">GraphQL</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            <span class="skill-pct">80%</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">PostgreSQL / MongoDB</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="87"></div></div>
+            <span class="skill-pct">87%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3 class="cat-title"><span class="cat-icon">◈</span> DEVOPS</h3>
+        <div class="skill-bars">
+          <div class="skill-item">
+            <span class="skill-name">Docker / K8s</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            <span class="skill-pct">78%</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">AWS / GCP</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            <span class="skill-pct">82%</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">CI/CD Pipelines</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            <span class="skill-pct">85%</span>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Linux / Bash</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            <span class="skill-pct">88%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tech tags -->
+    <div class="tech-tags">
+      <span class="tech-tag">React</span><span class="tech-tag">Next.js</span>
+      <span class="tech-tag">TypeScript</span><span class="tech-tag">Node.js</span>
+      <span class="tech-tag">Python</span><span class="tech-tag">Go</span>
+      <span class="tech-tag">Docker</span><span class="tech-tag">AWS</span>
+      <span class="tech-tag">PostgreSQL</span><span class="tech-tag">MongoDB</span>
+      <span class="tech-tag">GraphQL</span><span class="tech-tag">REST</span>
+      <span class="tech-tag">Git</span><span class="tech-tag">Linux</span>
+      <span class="tech-tag">Figma</span><span class="tech-tag">GSAP</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2 class="section-title">PROJECTS<span class="blink">_</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card" data-id="01">
+        <div class="project-header">
+          <span class="project-num">// PROJECT_01</span>
+          <div class="project-links">
+            <a href="#" class="proj-link">GitHub</a>
+            <a href="#" class="proj-link live">Live ↗</a>
+          </div>
+        </div>
+        <h3 class="project-name">NeuralDash</h3>
+        <p class="project-desc">A real-time analytics dashboard powered by ML predictions. WebSocket streaming with a React frontend and Python backend.</p>
+        <div class="project-tags">
+          <span>React</span><span>Python</span><span>WebSocket</span><span>TensorFlow</span>
+        </div>
+        <div class="project-footer">
+          <span class="project-status online">● DEPLOYED</span>
+        </div>
+      </div>
+
+      <div class="project-card featured" data-id="02">
+        <div class="project-header">
+          <span class="project-num">// PROJECT_02</span>
+          <div class="project-links">
+            <a href="#" class="proj-link">GitHub</a>
+            <a href="#" class="proj-link live">Live ↗</a>
+          </div>
+        </div>
+        <div class="featured-tag">★ FEATURED</div>
+        <h3 class="project-name">Nexus API</h3>
+        <p class="project-desc">High-performance REST & GraphQL API platform with auto-scaling, rate limiting, and built-in observability. Handles 10M+ req/day.</p>
+        <div class="project-tags">
+          <span>Node.js</span><span>GraphQL</span><span>Docker</span><span>AWS</span>
+        </div>
+        <div class="project-footer">
+          <span class="project-status online">● DEPLOYED</span>
+        </div>
+      </div>
+
+      <div class="project-card" data-id="03">
+        <div class="project-header">
+          <span class="project-num">// PROJECT_03</span>
+          <div class="project-links">
+            <a href="#" class="proj-link">GitHub</a>
+            <a href="#" class="proj-link live">Live ↗</a>
+          </div>
+        </div>
+        <h3 class="project-name">CryptoFlow</h3>
+        <p class="project-desc">Decentralized finance dashboard with wallet integration, live price feeds, and portfolio tracking across multiple chains.</p>
+        <div class="project-tags">
+          <span>Next.js</span><span>Web3.js</span><span>PostgreSQL</span><span>Redis</span>
+        </div>
+        <div class="project-footer">
+          <span class="project-status online">● DEPLOYED</span>
+        </div>
+      </div>
+
+      <div class="project-card" data-id="04">
+        <div class="project-header">
+          <span class="project-num">// PROJECT_04</span>
+          <div class="project-links">
+            <a href="#" class="proj-link">GitHub</a>
+          </div>
+        </div>
+        <h3 class="project-name">DevOps Kit</h3>
+        <p class="project-desc">Open-source CLI toolkit for automated deployment pipelines, secret management, and infrastructure provisioning on any cloud.</p>
+        <div class="project-tags">
+          <span>Go</span><span>Docker</span><span>Terraform</span><span>Bash</span>
+        </div>
+        <div class="project-footer">
+          <span class="project-status wip">◌ IN PROGRESS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2 class="section-title">CONTACT<span class="blink">_</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p class="contact-sub">// LET'S BUILD SOMETHING TOGETHER</p>
+        <p class="contact-body">Available for freelance work, full-time roles, and open source collaboration. Response time: <span class="highlight">&lt; 24h</span>.</p>
+        <div class="contact-links">
+          <a href="mailto:dozo@dev.io" class="c-link">
+            <span class="c-icon">✉</span> alex@dev.io
+          </a>
+          <a href="#" class="c-link">
+            <span class="c-icon">⌥</span> github.com/alexmorgan
+          </a>
+          <a href="#" class="c-link">
+            <span class="c-icon">⊞</span> linkedin.com/in/alexmorgan
+          </a>
+          <a href="#" class="c-link">
+            <span class="c-icon">◈</span> @dozo_dev
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contact-form">
+        <div class="form-group">
+          <label class="form-label">// NAME</label>
+          <input class="form-input" type="text" placeholder="your_name" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">// EMAIL</label>
+          <input class="form-input" type="email" placeholder="your@email.com" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">// MESSAGE</label>
+          <textarea class="form-input form-textarea" placeholder="Write your message here..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary full-width" id="submit-btn">
+          SEND_MESSAGE.exe
+        </button>
+        <p class="form-status" id="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-text">
+        <span class="bracket">[</span> Dozo <span class="bracket">]</span> — WEB DEVELOPER — 2024
+      </p>
+      <p class="footer-code">console.log("Thanks for visiting 👾");</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
